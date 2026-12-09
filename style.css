@@ -104,6 +104,22 @@ section p {
   margin: 0;
 }
 
+/* AI画像の設定 */
+.ai-images {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ai-images img {
+  width: 50%;
+  max-width: 250px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
 footer {
   background-color: #333;
   color: white;
@@ -115,6 +131,7 @@ footer p {
   margin: 0;
 }
 
+/* スマートフォン対応 */
 @media (max-width: 600px) {
 
   header {
@@ -144,5 +161,9 @@ footer p {
     padding: 25px 15px;
   }
 
+  .ai-images img {
+    width: 50%;
+    max-width: 200px;
+  }
 
 }
