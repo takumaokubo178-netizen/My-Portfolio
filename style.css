@@ -101,7 +101,6 @@ img {
   width: 50%;
   max-width: 250px;
   height: auto;
-  object-fit: cover;
   border-radius: 8px;
 }
 
@@ -139,7 +138,7 @@ footer {
 
   img {
     width: 50%;
-    max-width: 200px;
+    max-width: 250px;
   }
 
 }
