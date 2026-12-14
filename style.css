@@ -6,13 +6,23 @@
 
 body {
   margin: 0;
-  color: #333;
   line-height: 1.6;
+}
+
+h2 {
+  margin: 0 0 25px;
+}
+
+h3 {
+  margin: 0 0 15px;
+}
+
+p {
+  margin: 0;
 }
 
 a {
   text-decoration: none;
-  color: #333;
 }
 
 header {
@@ -23,7 +33,7 @@ header {
   align-items: center;
 }
 
-header h1 {
+h1 {
   font-size: 24px;
   margin: 0;
 }
@@ -36,7 +46,7 @@ header h1 {
   padding: 0;
 }
 
-.nav-list a {
+a {
   display: inline-block;
   background-color: #fff;
   color: #333;
@@ -45,43 +55,27 @@ header h1 {
   font-size: 14px;
   font-weight: bold;
   transition: 0.3s;
+
+  &:hover {
+    background-color: #4a90e2;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
 }
 
-.nav-list a:hover {
-  background-color: #4a90e2;
-  color: #fff;
-  transform: translateY(-3px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
 
 .main-visual {
   background-image: url("./images/background.png");
   background-size: cover;
   background-position: center;
-  background-repeat: no-repeat;
   text-align: center;
   padding: 100px 20px;
-}
-
-.main-visual h2 {
-  margin: 0 0 15px;
-}
-
-.main-visual p {
-  margin: 0;
 }
 
 section:not(.main-visual) {
   padding: 60px 40px;
   text-align: center;
-}
-
-section h2 {
-  margin: 0 0 30px;
-}
-
-section p {
-  margin: 0;
 }
 
 .skill-list {
@@ -96,15 +90,6 @@ section p {
   border-radius: 8px;
 }
 
-.skill h3 {
-  margin: 0 0 15px;
-}
-
-.skill p {
-  margin: 0;
-}
-
-/* AI画像の設定 */
 .ai-images {
   display: flex;
   justify-content: center;
@@ -112,7 +97,7 @@ section p {
   margin-top: 20px;
 }
 
-.ai-images img {
+img {
   width: 50%;
   max-width: 250px;
   height: auto;
@@ -127,21 +112,12 @@ footer {
   padding: 20px;
 }
 
-footer p {
-  margin: 0;
-}
-
-/* スマートフォン対応 */
 @media (max-width: 600px) {
 
   header {
     flex-direction: column;
     gap: 15px;
     padding: 20px;
-  }
-
-  .nav-list {
-    padding: 0;
   }
 
   .main-visual {
@@ -161,7 +137,7 @@ footer p {
     padding: 25px 15px;
   }
 
-  .ai-images img {
+  img {
     width: 50%;
     max-width: 200px;
   }
