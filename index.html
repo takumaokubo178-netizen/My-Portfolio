@@ -4,60 +4,275 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ポートフォリオ</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Web制作・生成AI画像制作・動画編集のポートフォリオサイトです。">
+  <title>Taku.Okubo Portfolio | Web Creator</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-  <header>
-    <h1>My Portfolio</h1>
-    <nav>
-      <ul class="nav-list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-      </ul>
-    </nav>
+
+  <header class="header">
+    <div class="header-inner">
+
+      <h1 class="logo">Taku.Okubo Portfolio</h1>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#skills">SKILLS</a></li>
+          <li><a href="#works">WORKS</a></li>
+        </ul>
+      </nav>
+
+    </div>
   </header>
 
   <main>
+
+    <!-- MAIN VISUAL -->
     <section class="main-visual">
-      <h2>Taku.Okubo Portfolio</h2>
-      <p>HTML / CSSを使用し作成いたしました。</p>
-    </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>HTMLとCSSを使用し、Web制作を行います。</p>
-    </section>
+      <div class="main-visual-inner">
 
-    <section id="skills">
-      <h2>Skills</h2>
+        <p class="main-subtitle">WEB CREATOR PORTFOLIO</p>
 
-      <div class="skill-list">
+        <h2>
+          Web Design &<br>
+          Creative Works
+        </h2>
 
-        <div class="skill">
-          <h3>レスポンシブデザインに対応可能です</h3>
-          <p>PC・スマートフォン、それぞれの画面サイズに適したWebサイトの制作が可能です。</p>
-        </div>
+        <p class="main-text">
+          HTML・CSSによるWeb制作<br>
+          生成AI画像制作・動画編集
+        </p>
 
-        <div class="skill">
-          <h3>AI画像生成に対応可能です</h3>
-          <p>ChatGPTを活用し、ご希望のイメージや用途に合わせたオリジナル画像の生成が可能です。</p>
-        
+        <a href="#works" class="main-button">
+          VIEW WORKS
+        </a>
 
-          <div class="ai-images">
-            <img src="./images/ai-character.png" alt="AI生成キャラクター">
-            <img src="./images/ai-background.png" alt="AI生成背景">
-          </div>
-        </div>
       </div>
+
     </section>
+
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+
+      <div class="section-inner">
+
+        <h2 class="section-title">ABOUT</h2>
+        <p class="section-subtitle">業務内容</p>
+
+        <div class="about-content">
+
+          <div class="about-image">
+            <img src="images/profile.png" alt="プロフィール画像">
+          </div>
+
+          <div class="about-text">
+
+            <h3>Web Creator</h3>
+
+            <p>
+              HTML・CSSを使用したWebサイト制作を行います。PC・スマートフォンなど、画面サイズに合わせたレスポンシブデザインに対応可能です。
+            </p>
+
+            <p>
+              また、ChatGPTを活用した生成AI画像制作や、動画編集にも取り組んでいます。
+            </p>
+
+            <p>
+              丁寧な作業と分かりやすいデザインを心がけ、一つひとつの制作に取り組んでおります。
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+
+      <div class="section-inner">
+
+        <h2 class="section-title">SKILLS</h2>
+        <p class="section-subtitle">対応可能なスキル</p>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+
+            <div class="skill-icon">HTML</div>
+
+            <h3>HTML5</h3>
+
+            <p>
+              見出しや文章、画像などを適切に配置し、分かりやすいWebサイトの構造を作成することができます。
+            </p>
+
+          </div>
+
+
+          <div class="skill-card">
+
+            <div class="skill-icon">CSS</div>
+
+            <h3>CSS3</h3>
+
+            <p>
+              FlexboxやGridなどを使用したレイアウト調整やデザインの再現が可能です。
+            </p>
+
+          </div>
+
+
+          <div class="skill-card">
+
+            <div class="skill-icon">RWD</div>
+
+            <h3>Responsive Design</h3>
+
+            <p>
+              メディアクエリを使用し、PC・タブレット・スマートフォンに対応したサイトを制作します。
+            </p>
+
+          </div>
+
+
+          <div class="skill-card">
+
+            <div class="skill-icon">AI</div>
+
+            <h3>AI Image Creation</h3>
+
+            <p>
+              ChatGPTの画像生成機能を活用し、イラストや背景画像などのオリジナル素材を制作できます。
+            </p>
+
+          </div>
+
+
+          <div class="skill-card">
+
+            <div class="skill-icon">VIDEO</div>
+
+            <h3>Video Editing</h3>
+
+            <p>
+              動画編集ソフトを使用したカット編集・テロップ・画像挿入などの動画制作が可能です。
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WORKS -->
+    <section class="section works" id="works">
+
+      <div class="section-inner">
+
+        <h2 class="section-title">WORKS</h2>
+        <p class="section-subtitle">制作実績</p>
+
+        <div class="works-grid">
+
+          <!-- AI IMAGE -->
+          <div class="work-card">
+
+            <div class="ai-gallery">
+
+              <img src="images/ai-01.png" alt="人物キャラクターのイラスト">
+
+              <img src="images/ai-02.png" alt="人物の仕事風景">
+
+              <img src="images/ai-03.png" alt="リビングの背景イラスト">
+
+              <img src="images/ai-04.png" alt="公園の背景イラスト">
+
+              <img src="images/ai-05.png" alt="柴犬のキャラクター">
+
+              <img src="images/ai-06.png" alt="AIテクノロジーのイメージ">
+
+              <img src="images/ai-07.png" alt="日本の街並み">
+
+              <img src="images/ai-08.png" alt="カフェのイラスト">
+
+              <img src="images/ai-09.png" alt="夕日の海の風景">
+
+            </div>
+
+            <div class="work-info">
+
+              <p class="work-category">AI IMAGE</p>
+
+              <h3>生成AI画像制作</h3>
+
+              <p>
+                ChatGPTの画像生成機能を活用し、オリジナルのキャラクターやイラスト、背景画像などを制作しています。
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- VIDEO -->
+          <div class="work-card video-card">
+
+            <img src="images/work-video.png" alt="動画編集作品">
+
+            <div class="work-info">
+
+              <p class="work-category">VIDEO EDITING</p>
+
+              <h3>動画編集制作実績</h3>
+
+              <p>
+                これまでに制作した動画編集作品の一部を掲載しています。カット編集・テロップ・画像挿入など、編集技術を活用した動画制作に取り組んでいます。
+              </p>
+
+              <a
+                href="https://fori.io/takuma-okubo-178"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link">
+
+                <span>動画編集作品を見る</span>
+
+                <span class="work-link-sub">
+                  VIEW VIDEO PORTFOLIO
+                </span>
+
+                <span class="work-link-arrow">↗</span>
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
   </main>
 
-  <footer>
-    <p>© 2026 My Portfolio</p>
+  <footer class="footer">
+
+    <p>&copy; 2026 Taku.Okubo Portfolio. All Rights Reserved.</p>
+
   </footer>
 
 </body>
-
 </html>
