@@ -88,11 +88,6 @@ img {
   box-shadow: 0 4px 10px rgba(38, 59, 94, 0.2);
 }
 
-
-/* =========================
-   MAIN VISUAL
-========================= */
-
 .main-visual {
   min-height: 550px;
 
@@ -154,11 +149,6 @@ img {
   transform: translateY(-3px);
 }
 
-
-/* =========================
-   COMMON SECTION
-========================= */
-
 .section {
   padding: 100px 20px;
 }
@@ -181,11 +171,6 @@ img {
   margin-bottom: 60px;
   font-size: 14px;
 }
-
-
-/* =========================
-   ABOUT
-========================= */
 
 .about-content {
   display: flex;
@@ -221,11 +206,6 @@ img {
 .about-text p {
   margin-bottom: 15px;
 }
-
-
-/* =========================
-   SKILLS
-========================= */
 
 .skills {
   background-color: #f5f8fc;
@@ -283,11 +263,6 @@ img {
   font-size: 14px;
   color: #666;
 }
-
-
-/* =========================
-   WORKS
-========================= */
 
 .works-grid {
   display: grid;
@@ -482,8 +457,6 @@ img {
 }
 
 @media screen and (max-width: 600px) {
-
-  /* HEADER */
 
   .header-inner {
     flex-direction: column;
